@@ -1,0 +1,9 @@
+{
+	"name": "leave",
+	"description": "A minimal D application.",
+	"authors": [
+		"stilsy"
+	],
+	"copyright": "Copyright © 2026, stilsy",
+	"license": "proprietary"
+}
